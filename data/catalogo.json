@@ -952,6 +952,41 @@
       "pdfPath": "Postres/25.yogur-de-limon.pdf"
     },
     {
+      "id": "Sopas/sopa-de-albondiguillas",
+      "category": "Sopas",
+      "title": "Sopa de albondiguillas",
+      "metadata": {
+        "Receta": "37",
+        "Chef": "Abuela Tere",
+        "Categoría": "Sopas",
+        "Raciones": "6",
+        "Dificultad": "media",
+        "Tiempo": "~100 min"
+      },
+      "image": {
+        "path": "Sopas/sopa-de-albondiguillas-imagen.png",
+        "alt": "Sopa de albondiguillas",
+        "logoPath": "Sopas/sopa-de-albondiguillas-logotipo.png",
+        "optimizedPath": "assets/web/Sopas/sopa-de-albondiguillas-imagen-f9add5bafb53c049f13f.webp"
+      },
+      "sections": [
+        {
+          "heading": "Ingredientes",
+          "markdown": "Para 6 personas; cantidades orientativas.\n\n| Ingrediente | Cantidad |\n|---|---:|\n| Pollo con hueso | ~1 kg |\n| Huesos para caldo | ~400 g |\n| Puerro | ~1 grande |\n| Agua | ~2,5 l |\n| Pan rallado | ~40 g |\n| Ajo | ~2 dientes |\n| Perejil fresco | ~10 g |\n| Zumo de limón | ~15 ml |\n| Sal | al gusto |"
+        },
+        {
+          "heading": "Elaboración",
+          "markdown": "1. Pon el pollo, los huesos y el puerro limpio en una olla con el agua. Lleva a ebullición, retira la espuma y cuece a fuego suave ~60-75 min, hasta que el pollo esté bien hecho.\n2. Saca el pollo, deja que se temple y retira piel y huesos. Pica la carne muy fina. Cuela el caldo y devuélvelo a la olla.\n3. Mezcla el pollo con el ajo y el perejil muy picados. Añade el pan rallado poco a poco. Si hace falta, incorpora unas cucharadas de caldo hasta obtener una masa que se pueda compactar.\n4. Divide la masa en dos. Añade el zumo de limón a una mitad y mezcla; deja la otra sin limón. Forma bolitas muy pequeñas, apretándolas con suavidad.\n5. Calienta el caldo a fuego suave y ajusta la sal. Incorpora las bolitas con cuidado: se irán al fondo. Mantén el caldo caliente, sin hervor fuerte, hasta que suban a la superficie y estén calientes por dentro. Sirve."
+        },
+        {
+          "heading": "Consejos",
+          "markdown": "- Las cantidades y los tiempos son orientativos.\n- Prueba primero una bolita: si se deshace, compacta más la masa y ajusta con pan rallado o unas gotas de caldo.\n- Contiene gluten si el pan rallado lo contiene."
+        }
+      ],
+      "markdown": "# Sopa de albondiguillas\n\n**Receta:** 37 · **Chef:** Abuela Tere · **Categoría:** Sopas · **Raciones:** 6 · **Dificultad:** media · **Tiempo:** ~100 min\n\n![Sopa de albondiguillas](sopa-de-albondiguillas-imagen.png)\n\n## Ingredientes\n\nPara 6 personas; cantidades orientativas.\n\n| Ingrediente | Cantidad |\n|---|---:|\n| Pollo con hueso | ~1 kg |\n| Huesos para caldo | ~400 g |\n| Puerro | ~1 grande |\n| Agua | ~2,5 l |\n| Pan rallado | ~40 g |\n| Ajo | ~2 dientes |\n| Perejil fresco | ~10 g |\n| Zumo de limón | ~15 ml |\n| Sal | al gusto |\n\n## Elaboración\n\n1. Pon el pollo, los huesos y el puerro limpio en una olla con el agua. Lleva a ebullición, retira la espuma y cuece a fuego suave ~60-75 min, hasta que el pollo esté bien hecho.\n2. Saca el pollo, deja que se temple y retira piel y huesos. Pica la carne muy fina. Cuela el caldo y devuélvelo a la olla.\n3. Mezcla el pollo con el ajo y el perejil muy picados. Añade el pan rallado poco a poco. Si hace falta, incorpora unas cucharadas de caldo hasta obtener una masa que se pueda compactar.\n4. Divide la masa en dos. Añade el zumo de limón a una mitad y mezcla; deja la otra sin limón. Forma bolitas muy pequeñas, apretándolas con suavidad.\n5. Calienta el caldo a fuego suave y ajusta la sal. Incorpora las bolitas con cuidado: se irán al fondo. Mantén el caldo caliente, sin hervor fuerte, hasta que suban a la superficie y estén calientes por dentro. Sirve.\n\n## Consejos\n\n- Las cantidades y los tiempos son orientativos.\n- Prueba primero una bolita: si se deshace, compacta más la masa y ajusta con pan rallado o unas gotas de caldo.\n- Contiene gluten si el pan rallado lo contiene.\n",
+      "pdfPath": "Sopas/37.sopa-de-albondiguillas.pdf"
+    },
+    {
       "id": "Sopas/sopa-de-esparragos",
       "category": "Sopas",
       "title": "Sopa de espárragos",
