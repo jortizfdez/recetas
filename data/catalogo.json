@@ -71,6 +71,45 @@
       "displayTitle": "Arroz meloso con secreto ibérico y setas"
     },
     {
+      "id": "Arroces/paella-de-marisco",
+      "category": "Arroces",
+      "title": "Paella de marisco",
+      "metadata": {
+        "Receta": "38",
+        "Chef": "Javi",
+        "Categoría": "Arroces",
+        "Raciones": "4 personas",
+        "Dificultad": "Media",
+        "Tiempo": "~1 h 40 min (incluido el remojo)"
+      },
+      "image": {
+        "path": "Arroces/paella-de-marisco-imagen.png",
+        "alt": "Paella de marisco",
+        "logoPath": "Arroces/paella-de-marisco-logotipo.png",
+        "optimizedPath": "assets/web/Arroces/paella-de-marisco-imagen-7b33965a7edcb0b1c7a0.webp"
+      },
+      "sections": [
+        {
+          "heading": "Ingredientes",
+          "markdown": "| Ingrediente | Cantidad |\n|---|---:|\n| Arroz bomba | 300 g |\n| Fumet de pescado | 1,2 l |\n| Sepia limpia | 250 g |\n| Gambones | 8 uds. |\n| Gambas arroceras | 200 g |\n| Mejillones | 500 g |\n| Almejas | 250 g |\n| Tomates pera maduros | 2 uds. |\n| Ajo | 3 dientes |\n| Carne de ñora | 1 cucharadita |\n| Pimentón dulce de la Vera | ½ cucharadita |\n| Azafrán | 15-20 hebras |\n| Aceite de oliva virgen extra | 50 ml |\n| Sal | Al gusto |"
+        },
+        {
+          "heading": "Elaboración",
+          "markdown": "1. Deja las almejas una hora en agua fría con sal en la nevera. Limpia los mejillones, pela las gambas y reserva las cabezas y cáscaras. Corta la sepia en dados, ralla los tomates y pica los ajos.\n2. Sofríe las cabezas y cáscaras de las gambas durante ~3 min, aplastándolas ligeramente. Incorpora el fumet, cocina ~15 min a fuego suave y cuela.\n3. Cocina las almejas y los mejillones al vapor por separado. Filtra sus jugos e incorpóralos al fumet. Reserva los moluscos cocidos y desecha los que permanezcan cerrados.\n4. Mide 900 ml de caldo y reserva otros 200 ml calientes. Infusiona el azafrán ligeramente machacado durante ~15 min en una pequeña parte de los 900 ml.\n5. Calienta el aceite en la paellera y marca los gambones durante ~30-45 segundos por cada lado. Retira y reserva. Dora la sepia durante ~4-6 min, dejando evaporar el agua que desprenda.\n6. Incorpora el ajo y sofríe ~30 segundos. Añade el tomate y la carne de ñora. Cocina a fuego medio durante ~12-18 min hasta obtener un sofrito espeso y concentrado. Aparta del fuego, añade el pimentón y mezcla unos segundos.\n7. Incorpora el arroz y rehoga durante ~1-2 min, impregnándolo bien con el sofrito.\n8. Añade los 900 ml de fumet caliente, incluida la infusión de azafrán. Rectifica de sal, reparte uniformemente el arroz y cocina destapado, sin remover, siguiendo los tiempos indicados.\n9. En el minuto 14, distribuye los gambones y las gambas peladas. En el minuto 16, añade los mejillones y las almejas. Termina la cocción hasta que el arroz esté seco y el marisco completamente cocinado.\n10. Una vez evaporado el caldo y cocinado el arroz, sube ligeramente la potencia durante ~20-40 segundos, vigilando el tostado. Retira físicamente la paellera del fuego y deja reposar ~5 min."
+        },
+        {
+          "heading": "Tiempos de cocción en vitrocerámica",
+          "markdown": "Contar desde que el caldo recupera el hervor. Las potencias y los tiempos son orientativos.\n\n| Minutos | Potencia | Cocción |\n|---|---|---|\n| 0-5 | 8/9 | Fuego fuerte |\n| 5-8 | 7/9 | Hervor uniforme |\n| 8-12 | 5/9 | Fuego medio |\n| 12-14 | 4-5/9 | Controlar evaporación |\n| 14-16 | 4/9 | Incorporar marisco |\n| 16-18 | 3-4/9 | Terminar de secar |\n| 18-20 | Según el punto | Finalizar y buscar socarrat |\n| ~5 min | Fuera del fuego | Reposo |"
+        },
+        {
+          "heading": "Consejos",
+          "markdown": "- Utiliza una paellera baja de fondo plano, preferiblemente de 36-38 cm, con una base adecuada al diámetro del fuego.\n- Seca bien el marisco antes de dorarlo.\n- Concentra el sofrito hasta que adquiera textura de mermelada.\n- Como referencia inicial, utiliza 300 ml de caldo por cada 100 g de arroz bomba.\n- No laves el arroz ni lo remuevas una vez incorporado el caldo.\n- Mantén la paellera destapada durante toda la cocción.\n- Anticipa las bajadas de potencia para compensar la inercia térmica de la vitrocerámica.\n- Si el arroz se seca demasiado pronto, añade caldo caliente en pequeñas cantidades de 50 ml.\n- Si queda demasiado caldo en el minuto 15, aumenta ligeramente la potencia para favorecer la evaporación.\n- El socarrat se reconoce por un ligero crepitar y un agradable aroma a tostado.\n- Retira siempre la paellera de la zona caliente para evitar que el calor residual pase el arroz.\n- Contiene pescado, crustáceos y moluscos."
+        }
+      ],
+      "markdown": "# Paella de marisco\n\n**Receta:** 38 · **Chef:** Javi · **Categoría:** Arroces · **Raciones:** 4 personas · **Dificultad:** Media · **Tiempo:** ~1 h 40 min (incluido el remojo)\n\n![Paella de marisco](paella-de-marisco-imagen.png)\n\n## Ingredientes\n\n| Ingrediente | Cantidad |\n|---|---:|\n| Arroz bomba | 300 g |\n| Fumet de pescado | 1,2 l |\n| Sepia limpia | 250 g |\n| Gambones | 8 uds. |\n| Gambas arroceras | 200 g |\n| Mejillones | 500 g |\n| Almejas | 250 g |\n| Tomates pera maduros | 2 uds. |\n| Ajo | 3 dientes |\n| Carne de ñora | 1 cucharadita |\n| Pimentón dulce de la Vera | ½ cucharadita |\n| Azafrán | 15-20 hebras |\n| Aceite de oliva virgen extra | 50 ml |\n| Sal | Al gusto |\n\n## Elaboración\n\n1. Deja las almejas una hora en agua fría con sal en la nevera. Limpia los mejillones, pela las gambas y reserva las cabezas y cáscaras. Corta la sepia en dados, ralla los tomates y pica los ajos.\n2. Sofríe las cabezas y cáscaras de las gambas durante ~3 min, aplastándolas ligeramente. Incorpora el fumet, cocina ~15 min a fuego suave y cuela.\n3. Cocina las almejas y los mejillones al vapor por separado. Filtra sus jugos e incorpóralos al fumet. Reserva los moluscos cocidos y desecha los que permanezcan cerrados.\n4. Mide 900 ml de caldo y reserva otros 200 ml calientes. Infusiona el azafrán ligeramente machacado durante ~15 min en una pequeña parte de los 900 ml.\n5. Calienta el aceite en la paellera y marca los gambones durante ~30-45 segundos por cada lado. Retira y reserva. Dora la sepia durante ~4-6 min, dejando evaporar el agua que desprenda.\n6. Incorpora el ajo y sofríe ~30 segundos. Añade el tomate y la carne de ñora. Cocina a fuego medio durante ~12-18 min hasta obtener un sofrito espeso y concentrado. Aparta del fuego, añade el pimentón y mezcla unos segundos.\n7. Incorpora el arroz y rehoga durante ~1-2 min, impregnándolo bien con el sofrito.\n8. Añade los 900 ml de fumet caliente, incluida la infusión de azafrán. Rectifica de sal, reparte uniformemente el arroz y cocina destapado, sin remover, siguiendo los tiempos indicados.\n9. En el minuto 14, distribuye los gambones y las gambas peladas. En el minuto 16, añade los mejillones y las almejas. Termina la cocción hasta que el arroz esté seco y el marisco completamente cocinado.\n10. Una vez evaporado el caldo y cocinado el arroz, sube ligeramente la potencia durante ~20-40 segundos, vigilando el tostado. Retira físicamente la paellera del fuego y deja reposar ~5 min.\n\n## Tiempos de cocción en vitrocerámica\n\nContar desde que el caldo recupera el hervor. Las potencias y los tiempos son orientativos.\n\n| Minutos | Potencia | Cocción |\n|---|---|---|\n| 0-5 | 8/9 | Fuego fuerte |\n| 5-8 | 7/9 | Hervor uniforme |\n| 8-12 | 5/9 | Fuego medio |\n| 12-14 | 4-5/9 | Controlar evaporación |\n| 14-16 | 4/9 | Incorporar marisco |\n| 16-18 | 3-4/9 | Terminar de secar |\n| 18-20 | Según el punto | Finalizar y buscar socarrat |\n| ~5 min | Fuera del fuego | Reposo |\n\n## Consejos\n\n- Utiliza una paellera baja de fondo plano, preferiblemente de 36-38 cm, con una base adecuada al diámetro del fuego.\n- Seca bien el marisco antes de dorarlo.\n- Concentra el sofrito hasta que adquiera textura de mermelada.\n- Como referencia inicial, utiliza 300 ml de caldo por cada 100 g de arroz bomba.\n- No laves el arroz ni lo remuevas una vez incorporado el caldo.\n- Mantén la paellera destapada durante toda la cocción.\n- Anticipa las bajadas de potencia para compensar la inercia térmica de la vitrocerámica.\n- Si el arroz se seca demasiado pronto, añade caldo caliente en pequeñas cantidades de 50 ml.\n- Si queda demasiado caldo en el minuto 15, aumenta ligeramente la potencia para favorecer la evaporación.\n- El socarrat se reconoce por un ligero crepitar y un agradable aroma a tostado.\n- Retira siempre la paellera de la zona caliente para evitar que el calor residual pase el arroz.\n- Contiene pescado, crustáceos y moluscos.\n",
+      "pdfPath": "Arroces/38.paella-de-marisco.pdf"
+    },
+    {
       "id": "Carnes/albondigas-caseras",
       "category": "Carnes",
       "title": "Albóndigas caseras",
